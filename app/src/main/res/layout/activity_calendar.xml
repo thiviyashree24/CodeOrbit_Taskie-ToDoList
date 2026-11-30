@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF0F7"
+    android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+        <TextView
+            android:id="@+id/btnCalendarBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="←"
+            android:textSize="24sp"
+            android:textColor="#625276"
+            android:fontFamily="sans-serif-medium"
+            android:padding="8dp" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="My Calendar 🐱"
+            android:textColor="#625276"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-rounded"
+            android:letterSpacing="0.02"
+            android:layout_marginTop="16dp"
+            android:layout_marginStart="4dp" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Plan your lovely days! ✨"
+            android:textColor="#9486AA"
+            android:textSize="15sp"
+            android:fontFamily="sans-serif"
+            android:letterSpacing="0.03"
+            android:layout_marginTop="8dp"
+            android:layout_marginStart="4dp" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_calendar_card"
+            android:padding="12dp"
+            android:layout_marginTop="22dp"
+            android:elevation="8dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/bg_month_header"
+                android:padding="8dp">
+                <TextView
+                    android:id="@+id/btnPreviousMonth"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:text="‹"
+                    android:textSize="32sp"
+                    android:textColor="#625276"
+                    android:gravity="center"
+                    android:background="@drawable/bg_month_button" />
+                <TextView
+                    android:id="@+id/tvCalendarMonth"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="November 2026"
+                    android:gravity="center"
+                    android:textColor="#625276"
+                    android:textSize="21sp"
+                    android:textStyle="bold"
+                    android:fontFamily="sans-serif-rounded"
+                    android:letterSpacing="0.02"
+                    android:padding="12dp" />
+                <TextView
+                    android:id="@+id/btnNextMonth"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:text="›"
+                    android:textSize="32sp"
+                    android:textColor="#625276"
+                    android:gravity="center"
+                    android:background="@drawable/bg_month_button" />
+            </LinearLayout>
+            <GridLayout
+                android:id="@+id/calendarGrid"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="7"
+                android:rowCount="7"
+                android:alignmentMode="alignMargins"
+                android:useDefaultMargins="false"
+                android:padding="4dp" />
+        </LinearLayout>
+        <TextView
+            android:id="@+id/tvCalendarTaskCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="♡ 0 Tasks  •  ✓ 0 Completed  •  0 Pending"
+            android:textColor="#9486AA"
+            android:textSize="14sp"
+            android:fontFamily="sans-serif-rounded"
+            android:background="@drawable/bg_task_count"
+            android:padding="14dp"
+            android:paddingStart="6dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="4dp" />
+        <TextView
+            android:id="@+id/tvSelectedDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Selected Date 📅"
+            android:textColor="#625276"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-rounded"
+            android:letterSpacing="0.02"
+            android:paddingStart="6dp"
+            android:padding="14dp"
+            android:background="@drawable/bg_selected_date"
+            android:layout_marginTop="26dp" />
+        <LinearLayout
+            android:id="@+id/calendarTaskContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_taskie_card"
+            android:padding="18dp"
+            android:layout_marginTop="14dp"
+            android:layout_marginBottom="20dp"
+            android:elevation="4dp">
+            <TextView
+                android:id="@+id/tvCalendarEmpty"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:gravity="center"
+                android:text="🌷\nNo tasks for this day!"
+                android:textColor="#9486AA"
+                android:textSize="16sp"
+                android:fontFamily="sans-serif-rounded"
+                android:lineSpacingExtra="6dp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

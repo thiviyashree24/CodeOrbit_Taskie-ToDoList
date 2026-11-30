@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F2FF"
+    android:fillViewport="true"
+    android:clipToPadding="false">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+        <!-- PREMIUM HEADER -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="22dp"
+            android:background="@drawable/bg_taskie_main"
+            android:elevation="5dp">
+            <TextView
+                android:id="@+id/btnStatsHome"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="←"
+                android:textColor="#625276"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:padding="12dp"
+                android:layout_marginBottom="14dp"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="YOUR LITTLE JOURNEY ✨"
+                android:textColor="#9486AA"
+                android:textSize="11sp"
+                android:letterSpacing="0.12"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="My Statistics 📊"
+                android:textColor="#625276"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-rounded"
+                android:layout_marginTop="8dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Every little step makes you stronger! 🌷"
+                android:textColor="#887A9F"
+                android:textSize="14sp"
+                android:layout_marginTop="5dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Keep shining, little star! ⭐"
+                android:textColor="#625276"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:layout_marginTop="16dp"
+                android:padding="10dp"
+                android:background="#EDE4FA"/>
+        </LinearLayout>
+
+        <!-- SECTION TITLE -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your Task Summary 🐱"
+            android:textColor="#625276"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-rounded"
+            android:layout_marginTop="26dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- SUMMARY CARDS -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <!-- TOTAL -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="132dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="10dp"
+                android:background="@drawable/bg_taskie_card"
+                android:elevation="3dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📝"
+                    android:textSize="27sp"/>
+
+                <TextView
+                    android:id="@+id/tvTotalTasks"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textColor="#625276"
+                    android:textSize="27sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="5dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Total Tasks"
+                    android:textColor="#9486AA"
+                    android:textSize="12sp"/>
+            </LinearLayout>
+
+            <!-- COMPLETED -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="132dp"
+                android:layout_weight="1"
+                android:layout_marginStart="6dp"
+                android:layout_marginEnd="6dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="10dp"
+                android:background="@drawable/bg_taskie_card"
+                android:elevation="3dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="✨"
+                    android:textSize="27sp"/>
+
+                <TextView
+                    android:id="@+id/tvCompletedTasks"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textColor="#9B83C5"
+                    android:textSize="27sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="5dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Completed"
+                    android:textColor="#9486AA"
+                    android:textSize="12sp"/>
+            </LinearLayout>
+
+            <!-- PENDING -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="132dp"
+                android:layout_weight="1"
+                android:layout_marginStart="6dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="10dp"
+                android:background="@drawable/bg_taskie_card"
+                android:elevation="3dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="⏳"
+                    android:textSize="27sp"/>
+
+                <TextView
+                    android:id="@+id/tvPendingTasks"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textColor="#E8A8C8"
+                    android:textSize="27sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="5dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Pending"
+                    android:textColor="#9486AA"
+                    android:textSize="12sp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- COMPLETION PROGRESS -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="22dp"
+            android:background="@drawable/bg_taskie_card"
+            android:elevation="3dp"
+            android:layout_marginTop="22dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Your Progress 🌷"
+                android:textColor="#625276"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-rounded"/>
+
+            <TextView
+                android:id="@+id/tvCompletionPercent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0% Completed"
+                android:textColor="#9B83C5"
+                android:textSize="25sp"
+                android:textStyle="bold"
+                android:layout_marginTop="18dp"/>
+
+            <ProgressBar
+                android:id="@+id/progressBarCompletion"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="16dp"
+                android:max="100"
+                android:progress="0"
+                android:progressTint="#B6A5CC"
+                android:progressBackgroundTint="#F0E7FA"
+                android:layout_marginTop="14dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Small steps lead to big dreams! 💜"
+                android:textColor="#9486AA"
+                android:textSize="12sp"
+                android:layout_marginTop="12dp"/>
+        </LinearLayout>
+
+        <!-- DAILY PRODUCTIVITY -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="22dp"
+            android:background="@drawable/bg_taskie_card"
+            android:elevation="3dp"
+            android:layout_marginTop="18dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Daily Productivity ☀️"
+                android:textColor="#625276"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-rounded"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Today's little achievements"
+                android:textColor="#B6A5CC"
+                android:textSize="12sp"
+                android:layout_marginTop="5dp"/>
+
+            <TextView
+                android:id="@+id/tvDailyStats"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Your daily progress will appear here."
+                android:textColor="#887A9F"
+                android:textSize="14sp"
+                android:lineSpacingExtra="7dp"
+                android:layout_marginTop="16dp"
+                android:padding="14dp"
+                android:background="#F8F2FF"/>
+        </LinearLayout>
+
+        <!-- WEEKLY STATISTICS -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="22dp"
+            android:background="@drawable/bg_taskie_card"
+            android:elevation="3dp"
+            android:layout_marginTop="18dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Weekly Overview 💜"
+                android:textColor="#625276"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-rounded"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Your seven-day progress"
+                android:textColor="#B6A5CC"
+                android:textSize="12sp"
+                android:layout_marginTop="5dp"/>
+
+            <TextView
+                android:id="@+id/tvWeeklyStats"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Your weekly statistics will appear here."
+                android:textColor="#887A9F"
+                android:textSize="14sp"
+                android:lineSpacingExtra="7dp"
+                android:layout_marginTop="16dp"
+                android:padding="14dp"
+                android:background="#F8F2FF"/>
+        </LinearLayout>
+
+        <!-- MONTHLY STATISTICS -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="22dp"
+            android:background="@drawable/bg_taskie_card"
+            android:elevation="3dp"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="28dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Monthly Overview 🌸"
+                android:textColor="#625276"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-rounded"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="A whole month of little wins"
+                android:textColor="#B6A5CC"
+                android:textSize="12sp"
+                android:layout_marginTop="5dp"/>
+
+            <TextView
+                android:id="@+id/tvMonthlyStats"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Your monthly statistics will appear here."
+                android:textColor="#887A9F"
+                android:textSize="14sp"
+                android:lineSpacingExtra="7dp"
+                android:layout_marginTop="16dp"
+                android:padding="14dp"
+                android:background="#F8F2FF"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
